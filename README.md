@@ -3,6 +3,11 @@
 A beginner-friendly Python web app that analyzes the sentiment of product reviews using TextBlob.
 Built with Flask, deployed on Render.com.
 
+# ReviewSense — Sentiment Analyzer
+
+[![Live Demo](https://img.shields.io/badge/Live%20Demo-Click%20Here-brightgreen)](https://reviewsense-8q12.onrender.com)
+
+
 ## What it does
 
 - User enters any text (e.g. a product review)
